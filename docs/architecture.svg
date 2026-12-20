@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="734" viewBox="0 0 1280 734" role="img" aria-labelledby="title desc">
+<title id="title">HanaRelay · One assistant, specialists on demand</title>
+<desc id="desc">The assistant answers directly or checks state locally. For harder work, the CLI takes a short brief and dispatches at most two concurrent steps. A separate optional reviewer checks the original evidence. An operator accepts the final text before local export. SQLite stores the state; uncertain calls are never replayed automatically.</desc>
+<defs>
+  <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#0e2033"/><stop offset=".5" stop-color="#0a1122"/><stop offset="1" stop-color="#141529"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#2abdd8" stop-opacity=".14"/><stop offset="1" stop-color="#2abdd8" stop-opacity="0"/></radialGradient>
+  <pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#a6bcdf" opacity=".11"/></pattern>
+  <marker id="teal" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#5eead4"/></marker>
+  <marker id="pink" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#ff98b0"/></marker>
+  <path id="petal" d="M0-4 C-16-12 -15-25 -6-29 L0-23 L6-29 C15-25 16-12 0-4Z"/>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#f2f7ff}
+    .big{font-size:35px;font-weight:bold;letter-spacing:-1px}.name{font-size:25px;font-weight:bold;letter-spacing:-.45px}
+    .body{font-size:19px;fill:#bbcae2}.label{font-family:'Courier New',monospace;font-size:16px;font-weight:bold;letter-spacing:1.5px}
+    .a{fill:#65e8d7}.p{fill:#ffa4b9}.v{fill:#c2aeff}.muted{fill:#93adcb}
+    .wire{fill:none;stroke-width:2.4;stroke:#5eead4;stroke-linejoin:round;stroke-linecap:round}
+    .node{fill:#111e30;stroke:#3c6177;stroke-width:1.6}.icon{fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+</defs>
+<rect width="1280" height="734" rx="26" fill="url(#sky)"/>
+<rect width="1280" height="734" rx="26" fill="url(#paper)"/>
+<ellipse cx="110" cy="310" rx="430" ry="420" fill="url(#halo)"/>
+<g transform="translate(78 69) scale(.9)" fill="#ffa5bc"><use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="4" fill="#ffe6b3"/></g>
+<text x="121" y="80" class="big">HanaRelay</text>
+<text x="1228" y="78" class="name" text-anchor="end" style="font-weight:400;fill:#c0d3ed">One assistant. Specialists on demand.</text>
+<path d="M50 116H1230" stroke="#36475d"/>
+<g class="wire" marker-end="url(#teal)">
+  <path d="M272 345 H300 Q315 345 315 330 V222 Q315 207 330 207 H361"/>
+  <path d="M272 393 H361"/>
+  <path d="M603 393 H635 Q647 393 647 381 V343 Q647 331 659 331 H694"/>
+  <path d="M603 393 H635 Q647 393 647 405 V443 Q647 455 659 455 H694"/>
+  <path d="M923 331 H948 Q964 331 964 347 V439 Q964 455 948 455 H923 M964 393 H1008"/>
+</g>
+<path d="M482 477 V561 M807 497 V561 M1120 477 V561" fill="none" stroke="#b69bf2" stroke-dasharray="5 6" stroke-width="2"/>
+<text x="48" y="262" class="label a">01  /  FRONT DESK</text>
+<rect x="48" y="285" width="224" height="192" rx="19" fill="#123447" stroke="#56cbd7" stroke-width="2"/>
+<g transform="translate(74 311)" color="#73efed" class="icon"><path d="M7 0H31Q38 0 38 7V20Q38 27 31 27H17L7 35V27Q0 27 0 20V7Q0 0 7 0Z"/><path d="M9 10H28 M9 17H21"/></g>
+<text x="73" y="387" class="name">Assistant</text>
+<text x="73" y="420" class="body">Chooses a path.</text><text x="73" y="446" class="body">Owns the reply.</text>
+<rect x="362" y="155" width="868" height="103" rx="17" fill="#102d36" stroke="#2e7775" stroke-width="1.5"/>
+<text x="388" y="194" class="label a">FAST PATH</text><text x="387" y="230" class="name">Answer directly</text>
+<path d="M639 178V234" stroke="#33565c"/><text x="675" y="197" class="body">Read progress from SQLite.</text><text x="675" y="227" class="body">Run fixed checks in code.</text>
+<rect x="989" y="184" width="216" height="46" rx="23" fill="#133f43"/><text x="1097" y="214" text-anchor="middle" class="a" style="font-size:19px;font-weight:bold">0 extra model calls</text>
+<text x="363" y="302" class="label a">02  /  DISPATCH</text>
+<rect x="362" y="318" width="241" height="159" rx="18" class="node"/>
+<text x="386" y="361" class="name">Local CLI</text><text x="386" y="398" class="body">Check the job key</text><text x="386" y="426" class="body">and token estimate.</text><text x="386" y="454" class="body">Claim a slot.</text>
+<rect x="695" y="287" width="228" height="87" rx="16" fill="#113232" stroke="#419786" stroke-width="1.5"/>
+<rect x="695" y="412" width="228" height="86" rx="16" fill="#113232" stroke="#419786" stroke-width="1.5"/>
+<text x="718" y="321" class="label a">SLOT  01</text><text x="718" y="353" class="name">Specialist A</text>
+<text x="718" y="446" class="label a">SLOT  02</text><text x="718" y="478" class="name">Specialist B</text>
+<text x="1010" y="302" class="label p">03  /  DECIDE</text>
+<rect x="1009" y="318" width="221" height="159" rx="18" fill="#301e30" stroke="#b76585" stroke-width="1.7"/>
+<text x="1031" y="357" class="name">Review gate</text><text x="1031" y="389" class="body">Blind if requested</text>
+<path d="M1032 408H1206" stroke="#704058"/><text x="1031" y="448" class="p" style="font-size:21px;font-weight:bold">Operator accepts</text>
+<rect x="48" y="562" width="1182" height="105" rx="18" fill="#211f3d" stroke="#62578e" stroke-width="1.5"/>
+<g class="icon" color="#c2aeff" transform="translate(79 591)"><ellipse cx="21" cy="8" rx="21" ry="8"/><path d="M0 8V38 C0 51 42 51 42 38V8 M0 23C0 36 42 36 42 23"/></g>
+<text x="148" y="610" class="name">SQLite ledger</text><text x="148" y="638" class="body">One per operator</text>
+<path d="M395 586V643 M876 586V643" stroke="#534e74"/>
+<text x="431" y="607" class="label v">DURABLE STATE</text><text x="431" y="638" class="body">Jobs, leases, token usage and results</text>
+<text x="912" y="607" class="label v">LOCAL EXPORT</text><text x="912" y="638" class="body">Write once. Read back.</text>
+<circle cx="55" cy="701" r="5" fill="#ffa4b9"/><text x="72" y="707" class="body" style="font-size:17px">Unknown receipt? Hold the job. Never resend automatically.</text>
+<text x="1229" y="707" class="label muted" text-anchor="end">LOCAL FIRST  /  v0.1</text>
+</svg>
